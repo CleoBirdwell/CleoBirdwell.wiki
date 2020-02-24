@@ -3,7 +3,8 @@ xGAR Comparison:
 Tool should extract lineups from NHL.com, bump that against Evolving Wilds database, and create a visual using R that compares two teams lineups.
 
 Example:
-![](https://imgur.com/rFRvQK1)
+
+![](https://i.imgur.com/rFRvQK1.png)
 
 Improvements:
 -Add Special Teams
